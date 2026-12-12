@@ -112,3 +112,7 @@ for the full gameplay command list.
   runs the jar — the engine stays 100% Java)
 - `index.js` at the repository root is the **legacy Node prototype** of the
   game, kept for reference; it is not the Java game.
+
+## License
+
+MIT - see [LICENSE](./LICENSE).
